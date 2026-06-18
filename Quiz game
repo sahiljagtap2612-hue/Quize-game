@@ -1,0 +1,34 @@
+print("Welcome to Quiz game")
+score=0
+
+#Question 1
+print("\n1. capital of India")
+print("A.Mumbai")
+print("B.Delhi")
+print("c.pune")
+
+ans= input("Enter answer:")
+
+if ans== "B" or ans =="b":
+    print("corect")
+    score+=1
+else:
+    print("Wrong")
+
+#Question 2
+print("\n2.Which languge are you learning?")
+print("A.python")
+print("B.HTML")
+print("C.CSE")
+ 
+ans = input("Enter answer:")
+
+if ans == "A" or ans =="a":
+    print("corect")
+    score+=1
+else:
+    print("Wrong")
+
+    #Final score
+    print("\final score=",score)
+
